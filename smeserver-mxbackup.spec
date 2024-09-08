@@ -2,7 +2,7 @@ Summary: MX Backup configuration panel for SME Server
 %define name smeserver-mxbackup
 Name: %{name}
 %define version 0.3
-%define release 4
+%define release 5
 Version: %{version}
 Release: %{release}
 License: GPL
@@ -10,19 +10,22 @@ Group: Networking/Daemons
 Source: %{name}-%{version}.tar.xz
 Packager: Pascal Schirrmann <schirrms@schirrms.net>
 BuildRoot: /var/tmp/%{name}-%{version}-%{release}-buildroot
-BuildRequires: e-smith-devtools
+BuildRequires: smeserver-devtools
 BuildArchitectures: noarch
 Requires: smeserver-release >= 10
-Requires: e-smith-email >= 5.6.0
-Requires: e-smith-formmagick >= 2.6.0
-Requires: e-smith-base
-Requires: e-smith-qmail >= 2.6.0
+Requires: smeserver-email >= 5.6.0
+Requires: smeserver-formmagick >= 2.6.0
+Requires: smeserver-base
+Requires: smeserver-qmail >= 2.6.0
 AutoReqProv: no
 
 %description
 Adds a MX Backup Configuration panel to the SME server-manager.
 
 %changelog
+* Sun Sep 08 2024 fix-e-smith-pkg.sh by Trevor Batley <trevor@batley.id.au> 0.3-5.sme
+- Fix e-smith references in smeserver-mxbackup [SME: 12732]
+
 * Sat Sep 07 2024 cvs2git.sh aka Brian Read <brianr@koozali.org> 0.3-4.sme
 - Roll up patches and move to git repo [SME: 12338]
 
