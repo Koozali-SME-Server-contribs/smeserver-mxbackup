@@ -2,9 +2,9 @@ Summary: MX Backup configuration panel for SME Server
 %define name smeserver-mxbackup
 Name: %{name}
 %define version 0.3
-%define release 5
+%define release 6
 Version: %{version}
-Release: %{release}
+Release: %{release}%{?dist}
 License: GPL
 Group: Networking/Daemons
 Source: %{name}-%{version}.tar.xz
@@ -23,6 +23,9 @@ AutoReqProv: no
 Adds a MX Backup Configuration panel to the SME server-manager.
 
 %changelog
+* Thu Nov 06 2025 Brian Read <brianr@koozali.org> 0.3-6.sme
+- Make sure rpm has .el8.sme in name [SME: 13275]
+
 * Sun Sep 08 2024 fix-e-smith-pkg.sh by Trevor Batley <trevor@batley.id.au> 0.3-5.sme
 - Fix e-smith references in smeserver-mxbackup [SME: 12732]
 
